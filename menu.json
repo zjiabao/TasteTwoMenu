@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "menuID": "home-main",
+  "version": "2026-08-15.1",
+  "publishedAt": "2026-08-14T23:00:37Z",
+  "items": [
+    {
+      "id": "dish-tomato-scrambled-eggs",
+      "name": "番茄炒蛋",
+      "detail": "酸甜开胃，口感软嫩，适合日常下饭。",
+      "category": "家常菜",
+      "isAvailable": true,
+      "sortOrder": 0,
+      "symbolName": "sun.max.fill",
+      "tintName": "tomato"
+    },
+    {
+      "id": "dish-braised-pork",
+      "name": "红烧肉",
+      "detail": "酱香浓郁，肥瘦相间，软糯不腻。",
+      "category": "家常菜",
+      "isAvailable": true,
+      "sortOrder": 1,
+      "symbolName": "flame.fill",
+      "tintName": "red"
+    },
+    {
+      "id": "dish-mapo-tofu",
+      "name": "麻婆豆腐",
+      "detail": "豆腐嫩滑，微辣下饭，可按口味调整。",
+      "category": "家常菜",
+      "isAvailable": true,
+      "sortOrder": 2,
+      "symbolName": "circle.grid.2x2.fill",
+      "tintName": "purple"
+    },
+    {
+      "id": "dish-dry-fried-green-beans",
+      "name": "干煸四季豆",
+      "detail": "豆角爽脆，蒜香十足，口感层次丰富。",
+      "category": "家常菜",
+      "isAvailable": true,
+      "sortOrder": 3,
+      "symbolName": "leaf.fill",
+      "tintName": "green"
+    },
+    {
+      "id": "dish-seaweed-egg-drop-soup",
+      "name": "紫菜蛋花汤",
+      "detail": "清淡鲜美，适合搭配家常菜。",
+      "category": "汤",
+      "isAvailable": true,
+      "sortOrder": 4,
+      "symbolName": "drop.fill",
+      "tintName": "blue"
+    },
+    {
+      "id": "staple-steamed-rice",
+      "name": "米饭",
+      "detail": "颗粒饱满，现煮热饭。",
+      "category": "主食",
+      "isAvailable": true,
+      "sortOrder": 5,
+      "symbolName": "takeoutbag.and.cup.and.straw.fill",
+      "tintName": "gold"
+    }
+  ]
+}
